@@ -1,4 +1,4 @@
-techwright is a Claude Code plugin for home tech support: computers, Wi-Fi and gadgets. It has one skill, `techwright`, and one standard-library script, `scripts/tech.py`, that only reads the machine. These pages describe version 0.1.1.
+techwright is an agent plugin for home tech support: computers, Wi-Fi and gadgets. It has one skill, `techwright`, and one standard-library script, `scripts/tech.py`, that only reads the machine. These pages describe version 0.1.1.
 
 ## What it does
 
