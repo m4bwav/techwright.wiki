@@ -6,6 +6,7 @@ Using it
 - [Install Python](Install-Python)
 - [Troubleshooting](Troubleshooting)
 - [Commands](Commands)
+- [Command list](Command-List)
 - [How verdicts are reached](How-Verdicts-Are-Reached)
 - [Recipes](Recipes)
 - [FAQ](FAQ)

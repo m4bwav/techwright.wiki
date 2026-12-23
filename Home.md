@@ -17,6 +17,7 @@ Not for account or device security (shieldwright), appliances (fixwright) or AI 
 
 - [Getting started](Getting-Started): install, first commands.
 - [Commands](Commands): every `tech.py` command and option, with sample output.
+- [Command list](Command-List): every command of `tech.py` 0.1.3 with its options, from the tool's own help.
 - [How verdicts are reached](How-Verdicts-Are-Reached): the network ladder, the disk and backup rules, the known events.
 - [Recipes](Recipes): common jobs, step by step.
 - [FAQ](FAQ)

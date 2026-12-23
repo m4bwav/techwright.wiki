@@ -1,1 +1,1 @@
-This wiki describes techwright 0.1.1 and was last updated on 2026-11-21. The plugin is MIT licensed. Report problems in the [issues](https://github.com/m4bwav/techwright/issues). Source: [m4bwav/techwright](https://github.com/m4bwav/techwright).
+This wiki describes techwright 0.1.1 and was last updated on 2026-11-21. The plugin is MIT licensed. Report problems in the [issues](https://github.com/m4bwav/techwright/issues). Source: [m4bwav/techwright](https://github.com/m4bwav/techwright). The [command list](Command-List) is from 0.1.3.
